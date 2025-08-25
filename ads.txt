@@ -1,0 +1,8 @@
+# ads.txt file for kontext-lora.org
+# This file is used to authorize digital sellers to sell advertising on this domain
+
+# Google AdSense
+google.com, ca-pub-4767564973565418, DIRECT, f08c47fec0942fa0
+
+# The following line indicates that only the sellers listed above are authorized to sell advertising on this domain
+# Direct relationships only - no third-party sellers authorized

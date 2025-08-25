@@ -1,0 +1,30 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://kontext-lora.org/sitemap.xml
+
+# Allow Google AdSense bot
+User-agent: Mediapartners-Google
+Allow: /
+
+# Allow all major search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# Disallow common admin paths (if any)
+Disallow: /admin/
+Disallow: /private/
+Disallow: *.log$
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
