@@ -1,8 +1,21 @@
-# ads.txt file for kontext-lora.org
-# This file is used to authorize digital sellers to sell advertising on this domain
-
-# Google AdSense
-google.com, ca-pub-4767564973565418, DIRECT, f08c47fec0942fa0
-
-# The following line indicates that only the sellers listed above are authorized to sell advertising on this domain
-# Direct relationships only - no third-party sellers authorized
+google.com, pub-4767564973565418, DIRECT, f08c47fec0942fa0
+google.com, pub-4914934854897757, DIRECT, f08c47fec0942fa0
+google.com, pub-4515707196050344, DIRECT, f08c47fec0942fa0
+google.com, pub-3479461918143140, DIRECT, f08c47fec0942fa0
+google.com, pub-9093189147364105, DIRECT, f08c47fec0942fa0
+google.com, pub-3831997213576914, DIRECT, f08c47fec0942fa0
+google.com, pub-2977125623925363, DIRECT, f08c47fec0942fa0
+google.com, pub-7291420450621421, DIRECT, f08c47fec0942fa0
+google.com, pub-0709751840321328, DIRECT, f08c47fec0942fa0
+google.com, pub-2154595723912977, DIRECT, f08c47fec0942fa0
+google.com, pub-9603555391598396, DIRECT, f08c47fec0942fa0
+google.com, pub-7003653577382496, DIRECT, f08c47fec0942fa0
+google.com, pub-4392553232408846, DIRECT, f08c47fec0942fa0
+google.com, pub-3399544028262309, DIRECT, f08c47fec0942fa0
+google.com, pub-6762879731814955, DIRECT, f08c47fec0942fa0
+google.com, pub-8150069612114351, DIRECT, f08c47fec0942fa0
+google.com, pub-9346728666813782, DIRECT, f08c47fec0942fa0
+google.com, pub-3019027762190231, DIRECT, f08c47fec0942fa0
+google.com, pub-6762879731814955, DIRECT, f08c47fec0942fa0
+google.com, pub-7512121311836052, DIRECT, f08c47fec0942fa0
+google.com, pub-8492837732873657, DIRECT, f08c47fec0942fa0
