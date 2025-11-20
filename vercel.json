@@ -1,0 +1,6 @@
+{
+  "buildCommand": "echo 'Build complete'",
+  "outputDirectory": ".",
+  "framework": null,
+  "public": false
+}
